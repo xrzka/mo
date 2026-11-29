@@ -20791,6 +20791,12 @@
           "label": "度盘",
           "password": "q53i",
           "url": "https://pan.baidu.com/s/1hR1CZvY1QOzMqOnyFf4f_w?pwd=q53i"
+        },
+        {
+          "name": "传说级英雄是学院优等生",
+          "label": "度盘",
+          "password": "wr9j",
+          "url": "https://pan.baidu.com/s/1nR1Q323CrjlLugyglcU2ew?pwd=wr9j"
         }
       ],
       "tags": [
@@ -20802,7 +20808,7 @@
       "kind": "导航卡",
       "need_login": false,
       "update_info": "2026-11-22 建档 9 条",
-      "note": "建档（2026-11-22）：汇总十八张卡的原链接与提取码，来源 manual-novel-app-wenku8-flutter / manual-study-doc-yuwen / manual-novel-jp-5 / manual-novel-jp-6 / manual-novel-dl-12 / manual-novel-dl-13 / manual-novel-jp-7 / manual-novel-dl-15 / manual-novel-dl-16；十八条均于 2026-11-19 ~ 11-22 实测有效。今后缀*成章新分享直接往这张卡的 links 追加。"
+      "note": "建档（2026-11-22）：汇总十九张卡的原链接与提取码，来源 manual-novel-app-wenku8-flutter / manual-study-doc-yuwen / manual-novel-jp-5 / manual-novel-jp-6 / manual-novel-dl-12 / manual-novel-dl-13 / manual-novel-jp-7 / manual-novel-dl-15 / manual-novel-dl-16；十九条均于 2026-11-19 ~ 11-22 实测有效。今后缀*成章新分享直接往这张卡的 links 追加。"
     },
     {
       "id": "manual-pickup-site-sound-lab",
@@ -21171,6 +21177,26 @@
       "update_info": "2026-11-28 实测 4 万件収録",
       "note": "实测（2026-11-28 12:2x）：站活着（首页 HTTP 200，112KB，标题「エロゲ無料試し読み・同人ゲーム サンプルまとめ｜DLsite・FANZA 40,000件収録」）；headless Chrome 直连曾 ERR_CONNECTION_RESET 一次（瞬时），curl 浏览器 UA 直连与 7890 代理均 200。日文 WordPress 型聚合站，本站无年齢確認墙（外站 DLsite/FANZA 各自有墙）。联盟号 kosuke44-003（DMM 跳转带返佣）——收录为免费试玩/体验版目录参考。",
       "adult": true
+    },
+    {
+      "id": "manual-novel-kr-11",
+      "name": "传说级英雄是学院优等生（度盘）",
+      "section": "novel",
+      "subsection": "kr",
+      "description": "韩网文《传说级英雄是学院优等生》（전설급 영웅 × 아카데미 우등생构词）网盘分享：共 3 个文件。学院流×回归/转生系设定——传说级英雄降维进学院当优等生（韩式 아카데미물 题材），中文翻译版。永久有效分享，提取码在链接内自动填充。",
+      "url": "https://pan.baidu.com/s/1nR1Q323CrjlLugyglcU2ew?pwd=wr9j",
+      "tags": [
+        "韩网文",
+        "韩轻",
+        "学院流",
+        "网盘",
+        "度盘"
+      ],
+      "kind": "网盘分享",
+      "need_login": false,
+      "update_info": "2026-11-30 分享（缀*成章，永久有效）",
+      "note": "实测（2026-11-30 00:4x）：链接有效（提取码 wr9j 已在链接内自动填充），分享者「缀*成章」，过期时间：永久有效；共 3 个文件（00:43 分享）。原文韩文标题与作者未核实（按题名定性 KR 学院物翻译包；若实为日轻/原创中文再改分区）。同分享者其余分享见「缀*成章 网盘分享合集」卡。",
+      "password": "wr9j"
     }
   ]
 }
