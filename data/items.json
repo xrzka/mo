@@ -21245,7 +21245,27 @@
       "kind": "在线工具",
       "need_login": false,
       "update_info": "2026-12-04 实测单页可用",
-      "note": "实测（2026-12-04 16:0x）：站活着（首页 HTTP 200，29.9KB 单页，标题「CF 优选IP OR 反代IP 存活检测（OTC版）」）；检测逻辑为前端 JS 驱动（静态页无预置结果），未实际跑批量检测（无节点可测）。域名 llllllll.loc.cc（八个 l，loc.cc 子域）。OTC 社群 TG 频道 @otcfxq。"
+      "note": "实测（2026-12-04 16:0x）：站活着（首页 HTTP 200，29.9KB 单页，标题「CF 优选IP OR 反代IP 存活检测（OTC版）」）；检测逻辑为前端 JS 驱动（静态页无预置结果），未实际跑批量检测（无节点可测）。域名 llllllll.loc.cc（八个 l，loc.cc 子域）。OTC 社群 TG 频道 @otcfxq。姊妹工具：Check ProxyIP（manual-pickup-site-proxyip-check，Workers ProxyIP 检测场景）。"
+    },
+    {
+      "id": "manual-pickup-site-proxyip-check",
+      "name": "Check ProxyIP（ProxyIP 检测 · CF Workers）",
+      "section": "pickup",
+      "subsection": "site",
+      "description": "基于 Cloudflare Workers 的 ProxyIP 检测工具（开源项目 CF-Workers-CheckProxyIP）：单条/批量目标（IP、IPv6、域名、整段列表）实时解析与可用性验证，结果带落地 IP 与地图，可按地区筛选、导出 TXT/CSV，单条模式带历史回填。内附 ProxyIP 科普（Workers 出站 TCP 到 CF IP 段被禁 → 需第三方中转）。edgetunnel/epeius 这类项目配 ProxyIP 前先来体检。免登录。",
+      "url": "https://checkproxyip.yyy.gv.uy/",
+      "tags": [
+        "Cloudflare",
+        "Workers",
+        "ProxyIP",
+        "节点检测",
+        "在线工具",
+        "开源"
+      ],
+      "kind": "在线工具",
+      "need_login": false,
+      "update_info": "2026-12-04 实测单页可用",
+      "note": "实测（2026-12-04 23:1x）：站活着（首页 HTTP 200，168KB 单页，标题 Check ProxyIP）；检测功能未实跑（无 ProxyIP 目标可测），页面功能面完整（统计/进度/地图/导出齐备）。开源上游：github.com/cmliu/CF-Workers-CheckProxyIP。与「CF 优选IP/反代IP 存活检测」（manual-pickup-site-cf-ip-check）姊妹工具：那张面向节点优选订阅体检，这张面向 CF Workers ProxyIP（edgetunnel/epeius 场景）。域名 yyy.gv.uy 三级子域。"
     }
   ]
 }
