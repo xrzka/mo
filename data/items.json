@@ -21292,6 +21292,25 @@
       "update_info": "2026-12-05 分享（缀*成章，永久有效）",
       "note": "实测（2026-12-05 10:0x）：链接有效（提取码 53km 已在链接内自动填充），分享者「缀*成章」，过期时间：永久有效；共 3 个文件（10:07 分享）。原文标题与作者未核实（短题名 KR/JP 两可，按该分享者近期 KR 惯性落位；若实为日轻/原创中文再改分区）。同分享者其余分享见「缀*成章 网盘分享合集」卡。",
       "password": "53km"
+    },
+    {
+      "id": "manual-novel-site-kjnovels",
+      "name": "KJNovels（韩网文英译阅读站）",
+      "section": "novel",
+      "subsection": "site",
+      "description": "英文界面的翻译网文在线阅读站：主打韩网文英译（《The Royal Capital's Gatekeeper Reads the Newspaper》《Semi-Coercive Imperialist》《The Russian Emperor Is Too Good at Dictatorship》等人气作），全类型分馆（Fantasy/Martial Arts/Comedy/Drama/Psychological/Sci-fi 等），Browse/Updates/Search 三入口，带评分、章节数与每日更新，免费在线阅读免注册。",
+      "url": "https://kjnovels.com/",
+      "tags": [
+        "小说",
+        "阅读站",
+        "韩网文",
+        "英译",
+        "免费"
+      ],
+      "kind": "阅读站",
+      "need_login": false,
+      "update_info": "2026-12-11 实测可用",
+      "note": "实测（2026-12-11 00:2x）：站活着（首页 HTTP 200，374KB，英文站），内容为 KR 作者（신노아/지갑송/폭식마왕等）作品英译为主，直连无墙无验证；分类/搜索/更新页齐备，© 2026 活跃运营中。翻译质量与版权状态未核实（聚合翻译站通病）。"
     }
   ]
 }
