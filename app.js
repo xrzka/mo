@@ -1992,6 +1992,21 @@
     }
   }
 
+  /** 网盘域名换成可读的名字，不是一个干巴巴的 URL。 */
+  function panLabel(url) {
+    try {
+      const host = new URL(url).hostname.replace(/^www\./, "");
+      if (/baidu\.com$/.test(host)) return "百度网盘";
+      if (/aliyundrive|alipan/.test(host)) return "阿里云盘";
+      if (/quark/.test(host)) return "夸克网盘";
+      if (/xunlei/.test(host)) return "迅雷网盘";
+      if (/uc\.cn$/.test(host)) return "UC 网盘";
+      return host;
+    } catch {
+      return "网盘链接";
+    }
+  }
+
   /** 把公告配置落到 DOM 上。空字段一律跳过：管理员只填了提取码时，
    *  链接不该被清成空串。 */
   function applyNotice() {
