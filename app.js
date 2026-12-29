@@ -142,6 +142,8 @@
     // CS 区：以图片为主（只展示发布过的图）。条目里带 image 字段时，
     // 卡片主体直接展示那张图，不做链接型卡片。
     { id: "cs", label: "CS", icon: "🩹" },
+    // 未测试：站长丢链接的暂存区，实测后再挪正区分区。
+    { id: "untested", label: "未测试", icon: "🧪" },
   ];
 
   const SECTION_MAP = new Map(SECTIONS.map((s) => [s.id, s]));

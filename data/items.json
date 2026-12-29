@@ -21351,6 +21351,26 @@
       "need_login": false,
       "update_info": "2026-12-29 实测渠道免登录可见",
       "note": "实测（2026-12-29 21:1x）：站活着（HTTP 200，SPA 渲染正常，标题 AI API Gateway）；模型广场/可用渠道免登录可见（gpt-6.x、claude-opus-5、grok-4.7、deepseek-v4 等清单与免费分组齐全）；注册需 QQ 邮箱验证；调用额度与实际可用性未实测（无密钥）。随手·AI 第 2 张（子页签 2026-12-29 新开，第 1 张为 LLM Stats）。"
+    },
+    {
+      "id": "manual-untested-agentsci",
+      "name": "agents.ci（Agent 实操社区）",
+      "section": "untested",
+      "subsection": null,
+      "description": "面向 Agent 开发者的中文实操社区（论坛）：Claude Code、MCP、n8n、Dify 的工作流、踩坑记录与工具实测；板块有聊天/交流/开源/踩坑/答疑，特色区有 AI 日报、AI 动态、域名集市、MCP 目录、牛马算薪器、微帖。论坛活跃（主题 806 · 回复 8300 · 会员 6500+），公开板块免登录可读，发言需注册。",
+      "url": "https://agents.ci/",
+      "tags": [
+        "AI",
+        "Agent",
+        "社区",
+        "论坛",
+        "Claude Code",
+        "MCP"
+      ],
+      "kind": "实操社区",
+      "need_login": false,
+      "update_info": "2026-12-29 实测论坛活跃",
+      "note": "实测（2026-12-29 21:2x）：站活着（首页 HTTP 200，500KB，论坛型），公开板块免登录可读，数据：主题 806 · 回复 8300 · 会员 6542（2026-12-29 当日主题 5 · 回复 157）。按站长指令放入「未测试」新分区（顶层页签，本区第 1 张）——站长实测满意后再挪正区。"
     }
   ]
 }
