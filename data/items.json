@@ -21409,6 +21409,25 @@
       "need_login": false,
       "update_info": "2026-12-29 实测可读",
       "note": "实测（2026-12-29 21:4x）：帖子公开可读（免登录，Playwright 渲染 18s 出全文）；curl 直连/走代理均 TLS 握手失败、jina 被 CF 挑战拦——看雪反爬严，访问建议用真浏览器。主站已在库（manual-pickup-kanxue-bbs，随手·社区/网站），本卡为单帖不重复收站。技术内容未复现验证（忠实转述帖内自述）。"
+    },
+    {
+      "id": "manual-pickup-forum-uf-freetier",
+      "name": "UF「free tier」雷达（AI 免费额度羊毛流）",
+      "section": "pickup",
+      "subsection": "forum",
+      "description": "Universe Federation（HHHL 社区，Discourse 论坛）的 free tier 标签流：AI 免费额度羊毛雷达——模型免费档发布（Claude/GPT/Gemini free tier）、兑换活动（HubSpot 积分换一年 ChatGPT Business）、云免费资源（二手 Pixel 7 开谷歌官方 VPN、Muse 蹲守甲骨文免费 ARM 实例）、学生验证等。ai_radar 机器人自动发帖、当日多条高频更新；社区板块：福利羊毛 1028 帖、模型发布 1669、工具分享 1607、CVE 漏洞 65 等。",
+      "url": "https://dc.hhhl.cc/t/free_tier",
+      "tags": [
+        "AI",
+        "羊毛",
+        "免费额度",
+        "论坛",
+        "雷达"
+      ],
+      "kind": "论坛标签流",
+      "need_login": false,
+      "update_info": "2026-12-29 实测当日多条更新",
+      "note": "实测（2026-12-29 21:4x）：HTTP 200，内容公开免登录（Discourse 论坛，curl 可直达）；free_tier 标签页聚合 AI 免费额度动态，ai_radar 机器人发帖频率高（当日 5+ 条）。主站 Universe Federation 已在库（manual-pickup-hhhl-uf，随手·社区/网站），本卡为其 free tier 标签流单独立卡。按站长指令落 随手·论坛（新开子页签，app.js 同步加定义）。"
     }
   ]
 }

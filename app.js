@@ -133,6 +133,7 @@
         { id: "ai", label: "AI" },
         { id: "code", label: "开源项目" },
         { id: "site", label: "社区/网站" },
+        { id: "forum", label: "论坛" },
         { id: "plugin", label: "插件" },
       ],
     },
