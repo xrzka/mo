@@ -2950,7 +2950,9 @@ async function listCustomItems(env) {
  *  公告是全网访客都能看到的位置，不能变成任意 HTML/脚本的投放点。 */
 const NOTICE_FIELDS = {
   totalUrl: 600,     // 总合集链接
+  total2Url: 600,    // 总合集链接 2（第二个网盘合集，可留空）
   totalPwd: 40,      // 总合集提取码
+  total2Pwd: 40,     // 总合集 2 提取码（无码留空）
   totalText: 200,    // 总合集补充说明
   unzipUrl: 600,     // 一键解压工具下载/网盘链接
   unzipText: 200,    // 解压工具补充说明
@@ -2970,7 +2972,7 @@ function normalizeNotice(body) {
     if (typeof v !== "string") return null;
     const s = v.trim();
     if (s.length > max) return null;
-    if ((k === "totalUrl" || k === "unzipUrl") && s && !/^https?:\/\//i.test(s)) return null;
+    if ((k === "totalUrl" || k === "total2Url" || k === "unzipUrl") && s && !/^https?:\/\//i.test(s)) return null;
     out[k] = s;
   }
   return out;

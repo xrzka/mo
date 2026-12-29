@@ -2002,20 +2002,23 @@
     const link = $("[data-notice-total-link]");
     if (link && typeof n.totalUrl === "string" && n.totalUrl) {
       link.href = n.totalUrl;
-      // 网盘域名换成可读的名字，不是一个干巴巴的 URL
-      let label = "网盘链接";
-      try {
-        const host = new URL(n.totalUrl).hostname.replace(/^www\./, "");
-        if (/baidu\.com$/.test(host)) label = "百度网盘";
-        else if (/aliyundrive|alipan/.test(host)) label = "阿里云盘";
-        else if (/quark/.test(host)) label = "夸克网盘";
-        else if (/xunlei/.test(host)) label = "迅雷网盘";
-        else if (/uc\.cn$/.test(host)) label = "UC 网盘";
-        else label = host;
-      } catch {
-        /* 保留默认文案 */
-      }
-      link.textContent = label;
+      link.textContent = panLabel(n.totalUrl);
+    }
+
+    // 总合集 2：第二个网盘合集，后台没配 total2Url 就整行收起
+    const t2wrap = $("[data-notice-total2-wrap]");
+    const t2link = $("[data-notice-total2-link]");
+    const hasT2 = typeof n.total2Url === "string" && n.total2Url;
+    if (t2wrap) t2wrap.hidden = !hasT2;
+    if (t2link && hasT2) {
+      t2link.href = n.total2Url;
+      t2link.textContent = panLabel(n.total2Url);
+    }
+    const t2pwd = $("[data-notice-total2-pwd]");
+    const t2pwdWrap = $("[data-notice-total2-pwd-wrap]");
+    if (typeof n.total2Pwd === "string") {
+      if (t2pwd) t2pwd.textContent = n.total2Pwd;
+      if (t2pwdWrap) t2pwdWrap.hidden = !n.total2Pwd;
     }
 
     const pwd = $("[data-notice-total-pwd]");
@@ -3109,6 +3112,8 @@
     { key: "totalUrl", label: "总合集链接", placeholder: "https://pan.baidu.com/s/xxxx?pwd=yyyy" },
     { key: "totalPwd", label: "总合集提取码", placeholder: "gu9g" },
     { key: "totalText", label: "总合集补充说明（可留空）", placeholder: "例如：一次拿全，含最新更新" },
+    { key: "total2Url", label: "总合集链接 2（可留空）", placeholder: "https://drive.uc.cn/s/xxxx" },
+    { key: "total2Pwd", label: "总合集提取码 2（可留空）", placeholder: "无提取码就留空" },
     { key: "unzipUrl", label: "一键解压工具链接（可留空）", placeholder: "https://…（不填就只用下面的「工具区」跳转）" },
     { key: "unzipText", label: "解压工具补充说明（可留空）", placeholder: "例如：电脑用 WinRAR，手机用 RAR" },
     { key: "extraText", label: "公告补充一句话（可留空）", placeholder: "例如：资源仅供学习交流，请于 24 小时内删除" },
