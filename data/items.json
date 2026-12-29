@@ -21390,6 +21390,25 @@
       "need_login": false,
       "update_info": "2026-12-29 实测面板可访问",
       "note": "实测（2026-12-29 21:3x）：站活着（HTTP 200，SPA 渲染正常，New API 面板实例，标题 AIPM）；模型广场/定价页免登录可看；实际模型清单与调用可用性未实测（无密钥）。未测试区第 2 张——站长实测满意后挪正区（候选：AI 中转站）。开源底座 QuantumNous New API，文档 docs.newapi.pro。"
+    },
+    {
+      "id": "manual-pickup-kanxue-292853",
+      "name": "看雪帖：GLM-5.3 驱动 Frida Stalker 绕过银行梆梆检测",
+      "section": "pickup",
+      "subsection": null,
+      "description": "看雪 Android 安全板块实战帖（2026-09，4.2 万浏览 · 59 回复）：用 GLM-5.3-FLASH 辅助完成某银行 APP 企业级加固壳（梆梆）反调试绕过的完整逆向——定位检测线程、Frida Stalker 指令级追踪退出路径、逐层回溯检测链路、定位触发检测的 memfd: 特征并实现多层防御绕过；帖内含「自然语言描述需求 → 生成可运行 Frida 脚本」的迭代工作流与优化技巧（30ms 批量打印、指令去重）。",
+      "url": "https://bbs.kanxue.com/thread-292853.htm",
+      "tags": [
+        "逆向",
+        "安全",
+        "Frida",
+        "安卓",
+        "教程"
+      ],
+      "kind": "实战教程帖",
+      "need_login": false,
+      "update_info": "2026-12-29 实测可读",
+      "note": "实测（2026-12-29 21:4x）：帖子公开可读（免登录，Playwright 渲染 18s 出全文）；curl 直连/走代理均 TLS 握手失败、jina 被 CF 挑战拦——看雪反爬严，访问建议用真浏览器。主站已在库（manual-pickup-kanxue-bbs，随手·社区/网站），本卡为单帖不重复收站。技术内容未复现验证（忠实转述帖内自述）。"
     }
   ]
 }
