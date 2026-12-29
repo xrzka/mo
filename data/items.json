@@ -21371,6 +21371,25 @@
       "need_login": false,
       "update_info": "2026-12-29 实测论坛活跃",
       "note": "实测（2026-12-29 21:2x）：站活着（首页 HTTP 200，500KB，论坛型），公开板块免登录可读，数据：主题 806 · 回复 8300 · 会员 6542（2026-12-29 当日主题 5 · 回复 157）。按站长指令放入「未测试」新分区（顶层页签，本区第 1 张）——站长实测满意后再挪正区。"
+    },
+    {
+      "id": "manual-untested-aipm",
+      "name": "AIPM（New API 中转面板实例）",
+      "section": "untested",
+      "subsection": null,
+      "description": "自建 New API 开源面板实例（站名 AIPM，「人工智能应用基座」）：统一 API 网关接入海量模型，兼容 OpenAI/Claude/Gemini 多协议（/v1/messages 等），带模型广场/定价页、控制台、多用户权限管理、负载均衡与按量透明计费；支持 Cherry Studio、CC Switch 等常用 AI 应用一键配置。",
+      "url": "https://emtf.aipm9527.site/",
+      "tags": [
+        "AI",
+        "API中转",
+        "New API",
+        "网关",
+        "自建面板"
+      ],
+      "kind": "API 网关面板",
+      "need_login": false,
+      "update_info": "2026-12-29 实测面板可访问",
+      "note": "实测（2026-12-29 21:3x）：站活着（HTTP 200，SPA 渲染正常，New API 面板实例，标题 AIPM）；模型广场/定价页免登录可看；实际模型清单与调用可用性未实测（无密钥）。未测试区第 2 张——站长实测满意后挪正区（候选：AI 中转站）。开源底座 QuantumNous New API，文档 docs.newapi.pro。"
     }
   ]
 }
